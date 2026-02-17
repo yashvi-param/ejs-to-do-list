@@ -1,16 +1,31 @@
 Home Route
-<img width="1919" height="977" alt="Screenshot 2026-02-14 221553" src="https://github.com/user-attachments/assets/1f33f9d6-b4a6-49fd-a4e6-3b964cc863fa" />
+<img width="1920" height="1080" alt="HOME ROUTE" src="https://github.com/user-attachments/assets/a96a294f-6ac3-4e13-921c-352a10c27ccb" />
 
 Undefined Route Handling
-<img width="1919" height="1015" alt="Screenshot 2026-02-14 223214" src="https://github.com/user-attachments/assets/1b9b8e33-21fd-4d68-920a-079c1053b369" />
+<img width="1920" height="1080" alt="Undefined Route Handling" src="https://github.com/user-attachments/assets/7a7ff714-52d2-4ed3-9b13-e25be7dc64ce" />
+
 
 Get All Todos
-<img width="1918" height="981" alt="Screenshot 2026-02-14 223432" src="https://github.com/user-attachments/assets/ae71e54a-390a-4430-91a3-287e4f0a0357" />
+<img width="1920" height="1080" alt="GET ALL ROUTES" src="https://github.com/user-attachments/assets/9a589684-bb06-4802-86fc-9575746d47e1" />
+
 
 Get Todo by ID
-<img width="1905" height="1023" alt="Screenshot 2026-02-14 223640" src="https://github.com/user-attachments/assets/a1ae1c21-f281-40fb-872e-053d56597a64" />
+<img width="1920" height="1080" alt="GET TODO BY ID" src="https://github.com/user-attachments/assets/54774a95-01dd-499a-b795-3595c4cb97b1" />
 
 Create Todo
+<img width="1920" height="1080" alt="CREATE THE NEW TO-DO" src="https://github.com/user-attachments/assets/6de77cbd-57d4-47cb-8972-54d7f60e1fda" />
+
+
+Update Todo (PATCH)
+<img width="1920" height="1080" alt="UPDATE THE TO-DO BY PATCH METHOD" src="https://github.com/user-attachments/assets/6409d3ac-81de-4aa6-bcf4-2e096cf66be2" />
+
+
+Update Todo (PUT)
+<img width="1920" height="1080" alt="UPDATE THE TO-DO BY PUT METHOD" src="https://github.com/user-attachments/assets/cf2234d0-f7b2-4990-9f1d-67d1cd4bb0a0" />
+
+
+Delete Todo
+<img width="1920" height="1080" alt="DELETE TO-DO" src="https://github.com/user-attachments/assets/101db548-640a-43ba-9217-b31407a3f795" />
 
 📝 To-Do List API (Node.js + Express)
 
